@@ -1,0 +1,10 @@
+
+---
+
+### **requirements.txt**
+
+```text
+python-dotenv
+typing-extensions
+langgraph
+langchain-openai
